@@ -1,0 +1,4 @@
+forge-server/** filter=lfs diff=lfs merge=lfs -text
+playit filter=lfs diff=lfs merge=lfs -text
+playit-cli filter=lfs diff=lfs merge=lfs -text
+playit.sock filter=lfs diff=lfs merge=lfs -text
